@@ -7,3 +7,14 @@ Awesome_ChattingApp은 익명성이 보장되는 누구나 빠르고 쉽게 다�
 *   별도의 로그인 절차 없이 닉네임만 입력하면 바로 채팅방 입장이 가능합니다.
 *   자신이 작성한 채팅과 다른 사람의 채팅을 구분해서 읽기 편합니다.
 *   심플한 디자인으로 인해 한눈에 채팅 내용을 읽을 수 있습니다.
+
+------------------------------------------------------------------------------------------------------------
+
+Awesome_ChattingApp is a chat app that anyone with anonymity can chat with a large number of people quickly and easily.
+This app was developed to chat quickly without the hassle of logging in. we implemented chatting services with firebase's real-time data I/O service.
+
+## Features
+
+*   You can enter the chat room right away by simply typing in your nickname without having to log in.
+*   It's easy to read the chat you created separately from the chat of others.
+*   The simple design allows you to read the chat at a glance.

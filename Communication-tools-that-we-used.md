@@ -1,0 +1,2 @@
+*   Google docs for writing important logs : https://docs.google.com/document/d/1BNw_6XDqAEb_z2QM1GEHxnfU61NbPqQNSCarEJzmlIg/edit
+*   Conference for development : [Discord](https://support.discord.com/hc/ko), [Kakao Talk](https://www.kakaocorp.com/service/KakaoTalk)

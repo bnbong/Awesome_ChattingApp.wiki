@@ -1,4 +1,4 @@
-![](docs/icon.png)
+![icon](docs/icon.png)
 
 We placed A, the first letter of Awesome_ChattingApp, in a speech bubble.
 

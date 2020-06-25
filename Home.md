@@ -1,5 +1,7 @@
 Welcome to the Awesome_ChattingApp wiki!
 
+Wiki author : [이준혁(bnbong)](https://github.com/bnbong/bnbong.github.io)
+
 Developer's info:
 > Back-End 박종윤(JJongmen)
 >
